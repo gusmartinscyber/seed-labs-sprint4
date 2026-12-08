@@ -1,0 +1,35 @@
+23fcc30 (HEAD -> master) task6: DENY x SAMEORIGIN, configuracao final e restauracao do frame busting
+ image_defender/apache_defender.conf | 11 ++++++-----
+ 1 file changed, 6 insertions(+), 5 deletions(-)
+ab8c846 compliance: remove CDN externo do atacante e fontes do defensor
+ attacker/attacker.html              | 1 -
+ defender/index.html                 | 1 -
+ image_defender/apache_defender.conf | 5 +----
+ 3 files changed, 1 insertion(+), 6 deletions(-)
+597a6ef task4: atributo sandbox no iframe do atacante
+ attacker/attacker.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+7bd6989 task3: frame busting com window.top e window.self
+ defender/index.html | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+454abdf task2: botao invisivel sobre o botao Explore Menu
+ attacker/attacker.css | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+c97ab8a task1: iframe do defensor cobrindo a janela e botao sobreposto
+ attacker/attacker.css  | 9 ++++++++-
+ attacker/attacker.html | 2 +-
+ 2 files changed, 9 insertions(+), 2 deletions(-)
+6f5fe9e baseline: Clickjacking Labsetup original
+ attacker/attacker.css               | 26 ++++++++++
+ attacker/attacker.html              | 20 ++++++++
+ attacker/hacked.html                | 16 +++++++
+ defender/defender.css               | 96 +++++++++++++++++++++++++++++++++++++
+ defender/index.html                 | 58 ++++++++++++++++++++++
+ docker-compose.yml                  | 32 +++++++++++++
+ image_attacker/Dockerfile           |  7 +++
+ image_attacker/apache_attacker.conf |  6 +++
+ image_attacker/server_name.conf     |  2 +
+ image_defender/Dockerfile           |  7 +++
+ image_defender/apache_defender.conf |  8 ++++
+ image_defender/server_name.conf     |  2 +
+ 12 files changed, 280 insertions(+)
